@@ -50,3 +50,11 @@ off as AI output would be a strange thing to do in a study app.
 - **Workspace** — overview, summaries at three depths, important concepts plus your own notes, MCQs (5/10/15/20), a timed quiz with navigator and flags, flipping flashcards with a revision pile, and short-answer questions with individual answer reveal.
 - **History and export** — library with search, date and subject filters, best scores; quiz attempts with full reviews; downloadable PDFs for summaries, MCQs (with answers or as a blank practice test), flashcards and short questions.
 - **Demo** — one click, no sign-up, with three sample lectures already processed.
+
+---
+
+# Authors
+- ***Abdul Saboor***
+- ***Khansa Younas***
+- ***Fiza Arif***
+---
