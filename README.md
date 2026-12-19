@@ -55,6 +55,7 @@ off as AI output would be a strange thing to do in a study app.
 
 # Authors
 - ***Abdul Saboor***
-- ***Khansa Younas***
 - ***Fiza Arif***
+- ***Amna Younas***
+- ***Khansa Younas***
 ---
