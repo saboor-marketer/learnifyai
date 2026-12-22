@@ -6,7 +6,7 @@ whole lot in a personal library with your quiz history.
 
 ## A note on the stack
 
-The original brief asked for Flask + PyMuPDF + Firebase + Bootstrap. This project was built in an
+The original brief asked for Flask + PyMuPDF + Neon + Bootstrap. This project was built in an
 environment that runs **Next.js (App Router) with PostgreSQL**, and a Flask server can't be hosted
 here — so rather than hand over code that wouldn't run, every feature was implemented properly on
 the available runtime. The mapping is close:
@@ -15,8 +15,8 @@ the available runtime. The mapping is close:
 |---|---|
 | Flask routes | Next.js route handlers in `src/app/api/*` |
 | PyMuPDF extraction | `unpdf` on the server, with magic-byte, size and image-only checks |
-| Firebase Firestore | PostgreSQL via Drizzle (`src/db/schema.ts`) — users, sessions, documents, materials, quiz attempts, card progress, activities, notes |
-| Firebase Authentication | scrypt password hashing, httpOnly session cookies, tokens stored hashed |
+| Neon Firestore | PostgreSQL via Drizzle (`src/db/schema.ts`) — users, sessions, documents, materials, quiz attempts, card progress, activities, notes |
+| Neon Authentication | scrypt password hashing, httpOnly session cookies, tokens stored hashed |
 | Google Gemini API | Same, server-side in `src/lib/study-engine.ts` |
 
 If you'd rather have the Flask version as source code for a different host, ask and it can be
